@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="308" viewBox="0 0 760 308" role="img" aria-labelledby="title description">
+  <title id="title">Top languages across public repositories</title>
+  <desc id="description">HTML: 43 repos, PHP: 27 repos, JavaScript: 3 repos, Python: 3 repos, Java: 2 repos, Kotlin: 1 repo, Other: 2 repos</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .heading { fill: #e6edf3; font-size: 17px; font-weight: 600; }
+    .subheading { fill: #8b949e; font-size: 11px; }
+    .language { fill: #e6edf3; font-size: 12px; }
+    .count, .empty { fill: #8b949e; font-size: 11px; }
+  </style>
+  <rect width="758" height="306" x="1" y="1" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <text x="24" y="34" class="heading">Top languages</text>
+  <text x="24" y="53" class="subheading">Primary language by original public repository</text>
+        <text x="24" y="95" class="language">HTML</text>
+        <rect x="150" y="82" width="420" height="9" rx="4" fill="#21262d"/>
+        <rect x="150" y="82" width="420" height="9" rx="4" fill="#e34c26"/>
+        <text x="592" y="91" class="count">43 repos</text>
+        <text x="24" y="125" class="language">PHP</text>
+        <rect x="150" y="112" width="420" height="9" rx="4" fill="#21262d"/>
+        <rect x="150" y="112" width="264" height="9" rx="4" fill="#777bb4"/>
+        <text x="592" y="121" class="count">27 repos</text>
+        <text x="24" y="155" class="language">JavaScript</text>
+        <rect x="150" y="142" width="420" height="9" rx="4" fill="#21262d"/>
+        <rect x="150" y="142" width="29" height="9" rx="4" fill="#f1e05a"/>
+        <text x="592" y="151" class="count">3 repos</text>
+        <text x="24" y="185" class="language">Python</text>
+        <rect x="150" y="172" width="420" height="9" rx="4" fill="#21262d"/>
+        <rect x="150" y="172" width="29" height="9" rx="4" fill="#3572a5"/>
+        <text x="592" y="181" class="count">3 repos</text>
+        <text x="24" y="215" class="language">Java</text>
+        <rect x="150" y="202" width="420" height="9" rx="4" fill="#21262d"/>
+        <rect x="150" y="202" width="20" height="9" rx="4" fill="#b07219"/>
+        <text x="592" y="211" class="count">2 repos</text>
+        <text x="24" y="245" class="language">Kotlin</text>
+        <rect x="150" y="232" width="420" height="9" rx="4" fill="#21262d"/>
+        <rect x="150" y="232" width="10" height="9" rx="4" fill="#58a6ff"/>
+        <text x="592" y="241" class="count">1 repo</text>
+        <text x="24" y="275" class="language">Other</text>
+        <rect x="150" y="262" width="420" height="9" rx="4" fill="#21262d"/>
+        <rect x="150" y="262" width="20" height="9" rx="4" fill="#58a6ff"/>
+        <text x="592" y="271" class="count">2 repos</text>
+</svg>
